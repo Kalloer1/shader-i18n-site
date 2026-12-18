@@ -1566,7 +1566,7 @@
       "projectId": "6uJCfiCH",
       "title": "Spooklementary",
       "author": "SpacEagle17",
-      "downloads": 3491821,
+      "downloads": 3496070,
       "iconUrl": "https://cdn.modrinth.com/data/6uJCfiCH/d99992fa45df7ab13ec3b20e357fe1930c10f381_96.webp",
       "description": "A Spooky, very moody and atmospheric Complementary Shaders Edit",
       "pageUrl": "https://modrinth.com/shader/spooklementary",
@@ -1647,7 +1647,8 @@
         "26.1.2",
         "26.2",
         "26.3",
-        "26.4"
+        "26.4",
+        "26.4.1"
       ],
       "gallery": [
         "https://cdn.modrinth.com/data/6uJCfiCH/images/16b942e3d1b6221726192776df5bb7482c3cf55f_350.webp",
@@ -2558,7 +2559,7 @@
       "projectId": "BrRak9pu",
       "title": "RenderPearl",
       "author": "Luracasmus",
-      "downloads": 1502678,
+      "downloads": 1504261,
       "iconUrl": "https://cdn.modrinth.com/data/BrRak9pu/5da818a17671dd9fc72f3ed184183ceca4a0d5b3.png",
       "description": "Clean, high performance shaders for modern hardware",
       "pageUrl": "https://modrinth.com/shader/renderpearl",
@@ -2587,7 +2588,8 @@
         "26.1.2",
         "26.2",
         "26.3",
-        "26.4"
+        "26.4",
+        "26.4.1"
       ],
       "gallery": [
         "https://cdn.modrinth.com/data/BrRak9pu/images/ca4c103984c68ebd3706560e472201e85fd56c62_350.webp",
@@ -6500,7 +6502,7 @@
       "projectId": "3cdrsl5X",
       "title": "PixelCraft Shaders",
       "author": "SpacEagle17",
-      "downloads": 178041,
+      "downloads": 178277,
       "iconUrl": "https://cdn.modrinth.com/data/3cdrsl5X/5f0b2ecf93df1b5001c9b9d0ddb95f01a57596f2_96.webp",
       "description": "PixelCraft Shaders is a Complementary Shaders edit aiming to replicate pixel art. Every screenshot is a new piece of art brought to life!",
       "pageUrl": "https://modrinth.com/shader/pixelcraft-shaders",
@@ -6589,7 +6591,8 @@
         "26.1.2",
         "26.2",
         "26.3",
-        "26.4"
+        "26.4",
+        "26.4.1"
       ],
       "gallery": [
         "https://cdn.modrinth.com/data/3cdrsl5X/images/908c41fe7ce1118fe6550f0c5c683f195980554c_350.webp",
@@ -16160,7 +16163,7 @@
       "projectId": "uKUzCNsg",
       "title": "Grindstone",
       "author": "Luracasmus",
-      "downloads": 32125,
+      "downloads": 32155,
       "iconUrl": "https://cdn.modrinth.com/data/uKUzCNsg/554c64ca4e629c4ab49068eb742038d7d0f3f705_96.webp",
       "description": "Anti-aliasing (SMAA) and sharpening for vanilla or Iris",
       "pageUrl": "https://modrinth.com/shader/smaa-mc",
@@ -16217,7 +16220,11 @@
         "26.4-snapshot-7",
         "26.4-snapshot-8",
         "26.4-snapshot-9",
-        "26.4.1-rc-1"
+        "26.4.1",
+        "26.4.1-rc-1",
+        "26.4.1-rc-2",
+        "26.4.1-rc-3",
+        "26.4.1-rc-4"
       ],
       "gallery": [
         "https://cdn.modrinth.com/data/uKUzCNsg/images/d995c9a5f76a9d5ae23f5417f70280fbf130c766_350.webp",
@@ -17597,6 +17604,48 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "revesperashader",
+      "projectId": "8g4QdJbB",
+      "title": "ReVespera VXPT",
+      "author": "Mei_Game",
+      "downloads": 24980,
+      "iconUrl": "https://cdn.modrinth.com/data/8g4QdJbB/4aec253bcb748e0e5871002d50a4a7606de59e18_96.webp",
+      "description": "This project is inspired by Eclipse shader, IterationRP, and HSPE shader.\nShader runs well on mobile phones.",
+      "pageUrl": "https://modrinth.com/shader/revesperashader",
+      "gameVersions": [
+        "1.21.10",
+        "1.21.11",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/8g4QdJbB/images/515d1df93fa18c4f209072a0a36275f7dd9d6cf9_350.webp",
+        "https://cdn.modrinth.com/data/8g4QdJbB/images/427e80d194c99f998437ab03ebdc816e0fed7fc8_350.webp",
+        "https://cdn.modrinth.com/data/8g4QdJbB/images/ea8a5c2dc05137fe70286577b1c869e2762b1b3c_350.webp"
+      ],
+      "color": 5009501,
+      "categories": [
+        "colored-lighting",
+        "fantasy",
+        "iris",
+        "optifine",
+        "path-tracing",
+        "realistic",
+        "screenshot"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "makeup-breezy-shaders",
       "projectId": "ZsT2QmUU",
       "title": "MakeUp - Breezy",
@@ -17674,48 +17723,6 @@
         "reflections",
         "shadows",
         "vanilla-like"
-      ],
-      "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "revesperashader",
-      "projectId": "8g4QdJbB",
-      "title": "ReVespera VXPT",
-      "author": "Mei_Game",
-      "downloads": 24704,
-      "iconUrl": "https://cdn.modrinth.com/data/8g4QdJbB/4aec253bcb748e0e5871002d50a4a7606de59e18_96.webp",
-      "description": "This project is inspired by Eclipse shader, IterationRP, and HSPE shader.\nShader runs well on mobile phones.",
-      "pageUrl": "https://modrinth.com/shader/revesperashader",
-      "gameVersions": [
-        "1.21.10",
-        "1.21.11",
-        "1.21.5",
-        "1.21.6",
-        "1.21.7",
-        "1.21.8",
-        "1.21.9",
-        "26.1",
-        "26.1.1",
-        "26.1.2",
-        "26.2",
-        "26.3",
-        "26.4"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/8g4QdJbB/images/503428935c296f9f775a1f01d5d631b2edf2d5ad_350.webp",
-        "https://cdn.modrinth.com/data/8g4QdJbB/images/774bc688633b63b2b4e7fc6637e5769079e5c5af_350.webp",
-        "https://cdn.modrinth.com/data/8g4QdJbB/images/515d1df93fa18c4f209072a0a36275f7dd9d6cf9_350.webp"
-      ],
-      "color": 5009501,
-      "categories": [
-        "colored-lighting",
-        "fantasy",
-        "iris",
-        "optifine",
-        "path-tracing",
-        "realistic",
-        "screenshot"
       ],
       "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
@@ -19423,61 +19430,14 @@
       "lastSync": "2026-12-17"
     },
     {
-      "id": "emoji-like-shader",
-      "projectId": "6LmrkwMi",
-      "title": "Emoji like shader",
-      "author": "5weetdev",
-      "downloads": 20003,
-      "iconUrl": "https://cdn.modrinth.com/data/6LmrkwMi/1b25336868c927f08e338cb7991eecc807bb89ea_96.webp",
-      "description": "A sequel to the **Ascii like shader**, unlike the first one, this one replaces everything with emojis.",
-      "pageUrl": "https://modrinth.com/shader/emoji-like-shader",
-      "gameVersions": [
-        "1.17",
-        "1.17.1",
-        "1.18",
-        "1.18.1",
-        "1.18.2",
-        "1.19",
-        "1.19.1",
-        "1.19.2",
-        "1.19.3",
-        "1.19.4",
-        "1.20",
-        "1.20.1",
-        "1.20.2",
-        "1.20.3",
-        "1.20.4",
-        "1.20.5",
-        "1.20.6",
-        "1.21",
-        "1.21.1"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/6LmrkwMi/images/5a5d2eaa54c3f2487097dfb9bc475da6e83efbfa_350.webp",
-        "https://cdn.modrinth.com/data/6LmrkwMi/images/c8733a302f0131bd19a2bb82fcb468bf2267409f_350.webp",
-        "https://cdn.modrinth.com/data/6LmrkwMi/images/f37a4dde9a96b633ef3e05bf63024e72fa8b220c_350.webp"
-      ],
-      "color": 16567356,
-      "categories": [
-        "bloom",
-        "cursed",
-        "low",
-        "optifine",
-        "potato"
-      ],
-      "hasNativeZhCN": null,
-      "noEnUsLang": true,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "komorebi-shaders",
+      "id": "lomorebi-shaders",
       "projectId": "4X4NFRB3",
       "title": "Lomborebi Shaders",
       "author": "pauschaL",
-      "downloads": 19949,
+      "downloads": 20107,
       "iconUrl": "https://cdn.modrinth.com/data/4X4NFRB3/7b75cef9ee5f4283fc30f027818b1882d6fb2acf_96.webp",
       "description": "An anime-inspired Minecraft shader pack featuring crisp cel-shaded block outlines, fluffy clouds, and glowing ores. It gives the game a vibrant, cozy aesthetic with a sleek and satisfying block selection outline",
-      "pageUrl": "https://modrinth.com/shader/komorebi-shaders",
+      "pageUrl": "https://modrinth.com/shader/lomorebi-shaders",
       "gameVersions": [
         "1.18",
         "1.18.1",
@@ -19534,6 +19494,53 @@
         "shadows"
       ],
       "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
+      "id": "emoji-like-shader",
+      "projectId": "6LmrkwMi",
+      "title": "Emoji like shader",
+      "author": "5weetdev",
+      "downloads": 20003,
+      "iconUrl": "https://cdn.modrinth.com/data/6LmrkwMi/1b25336868c927f08e338cb7991eecc807bb89ea_96.webp",
+      "description": "A sequel to the **Ascii like shader**, unlike the first one, this one replaces everything with emojis.",
+      "pageUrl": "https://modrinth.com/shader/emoji-like-shader",
+      "gameVersions": [
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/6LmrkwMi/images/5a5d2eaa54c3f2487097dfb9bc475da6e83efbfa_350.webp",
+        "https://cdn.modrinth.com/data/6LmrkwMi/images/c8733a302f0131bd19a2bb82fcb468bf2267409f_350.webp",
+        "https://cdn.modrinth.com/data/6LmrkwMi/images/f37a4dde9a96b633ef3e05bf63024e72fa8b220c_350.webp"
+      ],
+      "color": 16567356,
+      "categories": [
+        "bloom",
+        "cursed",
+        "low",
+        "optifine",
+        "potato"
+      ],
+      "hasNativeZhCN": null,
+      "noEnUsLang": true,
       "lastSync": "2026-12-17"
     },
     {
@@ -31347,7 +31354,7 @@
       "projectId": "o8xggQ8S",
       "title": "retroview",
       "author": "Project516",
-      "downloads": 7527,
+      "downloads": 7577,
       "iconUrl": "https://cdn.modrinth.com/data/o8xggQ8S/9306bf7ba5201c07888fcbdd11ea823d5e437d84_96.webp",
       "description": "A retro-style shader for Minecraft!",
       "pageUrl": "https://modrinth.com/shader/retroview",
@@ -31712,6 +31719,8 @@
         "26.3-snapshot-7",
         "26.3-snapshot-8",
         "26.3-snapshot-9",
+        "26.4",
+        "26.4.1",
         "26w14a"
       ],
       "gallery": [
@@ -35869,69 +35878,11 @@
       "lastSync": "2026-12-17"
     },
     {
-      "id": "after-hours-shader",
-      "projectId": "vWdKXjPs",
-      "title": "After Hours",
-      "author": "skeeder461",
-      "downloads": 5983,
-      "iconUrl": "https://cdn.modrinth.com/data/vWdKXjPs/aa3f7dd489a83ca5f5a98df7e8b809cef81034e8_96.webp",
-      "description": "A  Luminal Shader Inspired By RainCore",
-      "pageUrl": "https://modrinth.com/shader/after-hours-shader",
-      "gameVersions": [
-        "1.18",
-        "1.18.1",
-        "1.18.2",
-        "1.19",
-        "1.19.1",
-        "1.19.2",
-        "1.19.3",
-        "1.19.4",
-        "1.20",
-        "1.20.1",
-        "1.20.2",
-        "1.20.3",
-        "1.20.4",
-        "1.20.5",
-        "1.20.6",
-        "1.21",
-        "1.21.1",
-        "1.21.10",
-        "1.21.11",
-        "1.21.2",
-        "1.21.3",
-        "1.21.4",
-        "1.21.5",
-        "1.21.6",
-        "1.21.7",
-        "1.21.8",
-        "1.21.9",
-        "26.1",
-        "26.1.1",
-        "26.1.2"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/vWdKXjPs/images/c26cc43879d92d088bcfc1e0df6432116a7a535a_350.webp",
-        "https://cdn.modrinth.com/data/vWdKXjPs/images/0b4a5c21328db28ae92d68138a42eb79fa9170fa_350.webp",
-        "https://cdn.modrinth.com/data/vWdKXjPs/images/db5edffba2f80012239839ec2b4ce5da4b5a8418_350.webp"
-      ],
-      "color": 2965301,
-      "categories": [
-        "fantasy",
-        "iris",
-        "low",
-        "optifine",
-        "potato",
-        "vanilla-like"
-      ],
-      "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
       "id": "literally-nothing",
       "projectId": "9waoB7aa",
       "title": "Literally Nothing",
       "author": "Adko5558",
-      "downloads": 5976,
+      "downloads": 6003,
       "iconUrl": "https://cdn.modrinth.com/data/9waoB7aa/08996ea4edd21d28ac2c9601b60409e18cfa8de1.gif",
       "description": "The ultimate universal Mod/Plugin/Resource pack/Shader that does literally nothing and runs on everything!",
       "pageUrl": "https://modrinth.com/shader/literally-nothing",
@@ -36804,6 +36755,10 @@
         "26.4-snapshot-7",
         "26.4-snapshot-8",
         "26.4-snapshot-9",
+        "26.4.1-rc-1",
+        "26.4.1-rc-2",
+        "26.4.1-rc-3",
+        "26.4.1-rc-4",
         "26w14a",
         "3D-Shareware-v1.34",
         "a1.0.11",
@@ -36906,6 +36861,64 @@
         "vanilla",
         "velocity",
         "waterfall"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
+      "id": "after-hours-shader",
+      "projectId": "vWdKXjPs",
+      "title": "After Hours",
+      "author": "skeeder461",
+      "downloads": 5983,
+      "iconUrl": "https://cdn.modrinth.com/data/vWdKXjPs/aa3f7dd489a83ca5f5a98df7e8b809cef81034e8_96.webp",
+      "description": "A  Luminal Shader Inspired By RainCore",
+      "pageUrl": "https://modrinth.com/shader/after-hours-shader",
+      "gameVersions": [
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/vWdKXjPs/images/c26cc43879d92d088bcfc1e0df6432116a7a535a_350.webp",
+        "https://cdn.modrinth.com/data/vWdKXjPs/images/0b4a5c21328db28ae92d68138a42eb79fa9170fa_350.webp",
+        "https://cdn.modrinth.com/data/vWdKXjPs/images/db5edffba2f80012239839ec2b4ce5da4b5a8418_350.webp"
+      ],
+      "color": 2965301,
+      "categories": [
+        "fantasy",
+        "iris",
+        "low",
+        "optifine",
+        "potato",
+        "vanilla-like"
       ],
       "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
@@ -38188,6 +38201,39 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "light-shadow",
+      "projectId": "pWeVnXDz",
+      "title": "Light-Shadow",
+      "author": "cxxk",
+      "downloads": 5844,
+      "iconUrl": "",
+      "description": "Light and Shadow enhances Minecraft with improved block and sky lighting, shadow-map based shadows, GI occlusion, LabPBR material support, and atmospheric visual effects.",
+      "pageUrl": "https://modrinth.com/shader/light-shadow",
+      "gameVersions": [
+        "26.1.2",
+        "26.2",
+        "26.3"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/pWeVnXDz/images/7f013525d4adb1c0dbd7a7fe6d50b21ba3ad6d1c_350.webp",
+        "https://cdn.modrinth.com/data/pWeVnXDz/images/0ba025b154402b537e4a7083df02abde837ebf01_350.webp",
+        "https://cdn.modrinth.com/data/pWeVnXDz/images/fbc068ba0c4f6d3785ffb6cc66429f3f51f82cb6_350.webp"
+      ],
+      "color": "",
+      "categories": [
+        "colored-lighting",
+        "high",
+        "iris",
+        "path-tracing",
+        "pbr",
+        "reflections",
+        "shadows",
+        "vanilla-like"
+      ],
+      "hasNativeZhCN": true,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "dreamfall-shaders",
       "projectId": "xsT9i8EC",
       "title": "DreamFall Shaders",
@@ -38488,39 +38534,6 @@
         "shadows"
       ],
       "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "light-shadow",
-      "projectId": "pWeVnXDz",
-      "title": "Light-Shadow",
-      "author": "cxxk",
-      "downloads": 5765,
-      "iconUrl": "",
-      "description": "Light and Shadow enhances Minecraft with improved block and sky lighting, shadow-map based shadows, GI occlusion, LabPBR material support, and atmospheric visual effects.",
-      "pageUrl": "https://modrinth.com/shader/light-shadow",
-      "gameVersions": [
-        "26.1.2",
-        "26.2",
-        "26.3"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/pWeVnXDz/images/7f013525d4adb1c0dbd7a7fe6d50b21ba3ad6d1c_350.webp",
-        "https://cdn.modrinth.com/data/pWeVnXDz/images/0ba025b154402b537e4a7083df02abde837ebf01_350.webp",
-        "https://cdn.modrinth.com/data/pWeVnXDz/images/fbc068ba0c4f6d3785ffb6cc66429f3f51f82cb6_350.webp"
-      ],
-      "color": "",
-      "categories": [
-        "colored-lighting",
-        "high",
-        "iris",
-        "path-tracing",
-        "pbr",
-        "reflections",
-        "shadows",
-        "vanilla-like"
-      ],
-      "hasNativeZhCN": true,
       "lastSync": "2026-12-17"
     },
     {
@@ -39672,45 +39685,6 @@
         "medium",
         "optifine",
         "potato",
-        "shadows"
-      ],
-      "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "lvs-lite-visual-style",
-      "projectId": "WklzMcfM",
-      "title": "LVS — Lite Visual Style (Chocapic13' Shaders edit)",
-      "author": "Jack_Pulya",
-      "downloads": 5217,
-      "iconUrl": "https://cdn.modrinth.com/data/WklzMcfM/4be60be037d02782990d5c683c4de92c376964e8_96.webp",
-      "description": "A custom Chocapic13' Shaders edit featuring enhanced lighting, atmospheric nights, animated vegetation, water waves, and visual improvements for Minecraft 1.21.8 - 1.20.1 .",
-      "pageUrl": "https://modrinth.com/shader/lvs-lite-visual-style",
-      "gameVersions": [
-        "1.20.1",
-        "1.21",
-        "1.21.1",
-        "1.21.2",
-        "1.21.3",
-        "1.21.4",
-        "1.21.5",
-        "1.21.6",
-        "1.21.7",
-        "1.21.8"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/WklzMcfM/images/96d50eb79fb8e9d94e289d0666d9e98dbdc4c4b6_350.webp",
-        "https://cdn.modrinth.com/data/WklzMcfM/images/99deb8d04bab57b68cddf7e4e21678a9229bb3ab_350.webp",
-        "https://cdn.modrinth.com/data/WklzMcfM/images/624245166ed22e73f9cc008c39f47950ab24549a_350.webp"
-      ],
-      "color": 2364967,
-      "categories": [
-        "atmosphere",
-        "bloom",
-        "high",
-        "iris",
-        "medium",
-        "realistic",
         "shadows"
       ],
       "hasNativeZhCN": null,
@@ -41397,6 +41371,38 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "borderlined",
+      "projectId": "IKa4ktHZ",
+      "title": "Borderlined",
+      "author": "ewanhowell5195",
+      "downloads": 4345,
+      "iconUrl": "https://cdn.modrinth.com/data/IKa4ktHZ/ae08ee29955534627546feba5daa87e1405e82c3_96.webp",
+      "description": "A pack that adds an outline to everything!",
+      "pageUrl": "https://modrinth.com/shader/borderlined",
+      "gameVersions": [
+        "1.16.4",
+        "26.4"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/IKa4ktHZ/images/f28849b72fedf99d52b3cdba51d89189ef153684_350.webp",
+        "https://cdn.modrinth.com/data/IKa4ktHZ/images/11c206ca0e67564af81ed09bf32ff84a2935530a_350.webp",
+        "https://cdn.modrinth.com/data/IKa4ktHZ/images/32be809a950d19e0d57d1e5fa61af6748fe11e06_350.webp"
+      ],
+      "color": 5133103,
+      "categories": [
+        "16x",
+        "blocks",
+        "core-shaders",
+        "decoration",
+        "environment",
+        "minecraft",
+        "vanilla",
+        "vanilla-like"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "pholas-shaders",
       "projectId": "tcFb668D",
       "title": "Pholas Shaders",
@@ -41667,38 +41673,6 @@
       ],
       "hasNativeZhCN": null,
       "noEnUsLang": true,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "borderlined",
-      "projectId": "IKa4ktHZ",
-      "title": "Borderlined",
-      "author": "ewanhowell5195",
-      "downloads": 4250,
-      "iconUrl": "https://cdn.modrinth.com/data/IKa4ktHZ/ae08ee29955534627546feba5daa87e1405e82c3_96.webp",
-      "description": "A pack that adds an outline to everything!",
-      "pageUrl": "https://modrinth.com/shader/borderlined",
-      "gameVersions": [
-        "1.16.4",
-        "26.4"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/IKa4ktHZ/images/f28849b72fedf99d52b3cdba51d89189ef153684_350.webp",
-        "https://cdn.modrinth.com/data/IKa4ktHZ/images/11c206ca0e67564af81ed09bf32ff84a2935530a_350.webp",
-        "https://cdn.modrinth.com/data/IKa4ktHZ/images/32be809a950d19e0d57d1e5fa61af6748fe11e06_350.webp"
-      ],
-      "color": 5133103,
-      "categories": [
-        "16x",
-        "blocks",
-        "core-shaders",
-        "decoration",
-        "environment",
-        "minecraft",
-        "vanilla",
-        "vanilla-like"
-      ],
-      "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
     },
     {
@@ -50680,7 +50654,7 @@
       "projectId": "WfX3EInm",
       "title": "SoftShade Shader",
       "author": "PikaCat",
-      "downloads": 2449,
+      "downloads": 2453,
       "iconUrl": "https://cdn.modrinth.com/data/WfX3EInm/d327d2acb1b72e63674dccebdbbcd893e71f6260_96.webp",
       "description": "A stylized shaderpack with a soft artistic look, designed for players who care about smooth gameplay as much as visuals. Clean visuals, low performance impact, and comfortable to use for long sessions.",
       "pageUrl": "https://modrinth.com/shader/softshade-shader",
@@ -53354,6 +53328,71 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "neolux",
+      "projectId": "WWnqhWeH",
+      "title": "NeoLux",
+      "author": "LucasTHCR",
+      "downloads": 2093,
+      "iconUrl": "https://cdn.modrinth.com/data/WWnqhWeH/aaf0cc8f9ece17080478eee2757a9b9b98b0b635_96.webp",
+      "description": "Warm, low sunlight against quiet shade, soft volumetric clouds and dark water that mirrors the shore. A deferred shaderpack for Iris with a calm, cinematic look.",
+      "pageUrl": "https://modrinth.com/shader/neolux",
+      "gameVersions": [
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/WWnqhWeH/images/952af1f4751ca234db319153e4028d9c36691301_350.webp",
+        "https://cdn.modrinth.com/data/WWnqhWeH/images/e85863b6c111a6c6c5724a9c6670075672354ef6_350.webp",
+        "https://cdn.modrinth.com/data/WWnqhWeH/images/87d940b6bffdad608337472b37348cc5422bd58d_350.webp"
+      ],
+      "color": 7709094,
+      "categories": [
+        "atmosphere",
+        "bloom",
+        "foliage",
+        "iris",
+        "optifine",
+        "reflections",
+        "semi-realistic",
+        "shadows"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "dara",
       "projectId": "Z1f4EvKZ",
       "title": "Dara",
@@ -53431,71 +53470,6 @@
         "optifine",
         "potato",
         "semi-realistic"
-      ],
-      "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "neolux",
-      "projectId": "WWnqhWeH",
-      "title": "NeoLux",
-      "author": "LucasTHCR",
-      "downloads": 2077,
-      "iconUrl": "https://cdn.modrinth.com/data/WWnqhWeH/aaf0cc8f9ece17080478eee2757a9b9b98b0b635_96.webp",
-      "description": "Warm, low sunlight against quiet shade, soft volumetric clouds and dark water that mirrors the shore. A deferred shaderpack for Iris with a calm, cinematic look.",
-      "pageUrl": "https://modrinth.com/shader/neolux",
-      "gameVersions": [
-        "1.17",
-        "1.17.1",
-        "1.18",
-        "1.18.1",
-        "1.18.2",
-        "1.19",
-        "1.19.1",
-        "1.19.2",
-        "1.19.3",
-        "1.19.4",
-        "1.20",
-        "1.20.1",
-        "1.20.2",
-        "1.20.3",
-        "1.20.4",
-        "1.20.5",
-        "1.20.6",
-        "1.21",
-        "1.21.1",
-        "1.21.10",
-        "1.21.11",
-        "1.21.2",
-        "1.21.3",
-        "1.21.4",
-        "1.21.5",
-        "1.21.6",
-        "1.21.7",
-        "1.21.8",
-        "1.21.9",
-        "26.1",
-        "26.1.1",
-        "26.1.2",
-        "26.2",
-        "26.3",
-        "26.4"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/WWnqhWeH/images/952af1f4751ca234db319153e4028d9c36691301_350.webp",
-        "https://cdn.modrinth.com/data/WWnqhWeH/images/e85863b6c111a6c6c5724a9c6670075672354ef6_350.webp",
-        "https://cdn.modrinth.com/data/WWnqhWeH/images/87d940b6bffdad608337472b37348cc5422bd58d_350.webp"
-      ],
-      "color": 7709094,
-      "categories": [
-        "atmosphere",
-        "bloom",
-        "foliage",
-        "iris",
-        "optifine",
-        "reflections",
-        "semi-realistic",
-        "shadows"
       ],
       "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
@@ -57287,6 +57261,54 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "visuality-shaders",
+      "projectId": "vRmou5uM",
+      "title": "Visuality shaders",
+      "author": "Fluto_project",
+      "downloads": 1778,
+      "iconUrl": "https://cdn.modrinth.com/data/vRmou5uM/e12afd5179528bdc36d1501875327b845c5b8a2e_96.webp",
+      "description": "Visuality shaders follows one simple philosophy:\nBeautiful visuals, smooth performance, and an immersive Minecraft experience for everyone.",
+      "pageUrl": "https://modrinth.com/shader/visuality-shaders",
+      "gameVersions": [
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/vRmou5uM/images/a3ac8e07cd03814d20c37d4df4204ab302f4b209_350.webp",
+        "https://cdn.modrinth.com/data/vRmou5uM/images/9cffdf6bca7546961325beab245ddd75fc19fff9_350.webp",
+        "https://cdn.modrinth.com/data/vRmou5uM/images/e649fb4ec8bb6a79af4fd58b07831941c4f8deab_350.webp"
+      ],
+      "color": 8885403,
+      "categories": [
+        "iris",
+        "optifine"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "mistbound",
       "projectId": "iXjzmsNv",
       "title": "Mist Bound",
@@ -57379,54 +57401,6 @@
       ],
       "hasNativeZhCN": null,
       "noEnUsLang": true,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "visuality-shaders",
-      "projectId": "vRmou5uM",
-      "title": "Visuality shaders",
-      "author": "Fluto_project",
-      "downloads": 1768,
-      "iconUrl": "https://cdn.modrinth.com/data/vRmou5uM/e12afd5179528bdc36d1501875327b845c5b8a2e_96.webp",
-      "description": "Visuality shaders follows one simple philosophy:\nBeautiful visuals, smooth performance, and an immersive Minecraft experience for everyone.",
-      "pageUrl": "https://modrinth.com/shader/visuality-shaders",
-      "gameVersions": [
-        "1.19.1",
-        "1.19.2",
-        "1.19.3",
-        "1.19.4",
-        "1.20",
-        "1.20.1",
-        "1.20.2",
-        "1.20.3",
-        "1.20.4",
-        "1.20.5",
-        "1.20.6",
-        "1.21",
-        "1.21.1",
-        "1.21.10",
-        "1.21.11",
-        "1.21.2",
-        "1.21.3",
-        "1.21.4",
-        "1.21.5",
-        "1.21.6",
-        "1.21.7",
-        "1.21.8",
-        "1.21.9",
-        "26.1"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/vRmou5uM/images/a3ac8e07cd03814d20c37d4df4204ab302f4b209_350.webp",
-        "https://cdn.modrinth.com/data/vRmou5uM/images/9cffdf6bca7546961325beab245ddd75fc19fff9_350.webp",
-        "https://cdn.modrinth.com/data/vRmou5uM/images/e649fb4ec8bb6a79af4fd58b07831941c4f8deab_350.webp"
-      ],
-      "color": 8885403,
-      "categories": [
-        "iris",
-        "optifine"
-      ],
-      "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
     },
     {
@@ -68007,6 +67981,75 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "meeks-tweaks-radianced",
+      "projectId": "W2roaN8R",
+      "title": "Meek's Tweaks - Radianced",
+      "author": "HappyMeek",
+      "downloads": 948,
+      "iconUrl": "https://cdn.modrinth.com/data/W2roaN8R/e511de772f47edc0083b859915929a56b04b6afb.png",
+      "description": "Radianced version of Meek's Tweaks. An edit of the Trace - Radianced! shader. Adds vanilla style cloud options, new pixel water, more styles and lots of extra sliders.",
+      "pageUrl": "https://modrinth.com/shader/meeks-tweaks-radianced",
+      "gameVersions": [
+        "1.16.4",
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/W2roaN8R/images/5698c938fc09e8ca0701f6d08d62636461aa6d4b_350.webp",
+        "https://cdn.modrinth.com/data/W2roaN8R/images/c1908ecfff37eb40647eebcb1be746b8d2dc6068_350.webp",
+        "https://cdn.modrinth.com/data/W2roaN8R/images/16960b74e50f1797a180508ab83107311ce53bf1_350.webp"
+      ],
+      "color": 15124873,
+      "categories": [
+        "atmosphere",
+        "cartoon",
+        "colored-lighting",
+        "iris",
+        "low",
+        "medium",
+        "optifine",
+        "path-tracing",
+        "semi-realistic",
+        "vanilla-like"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "jasper-shaders",
       "projectId": "8gcPgAgn",
       "title": "Jasper Shaders",
@@ -68402,74 +68445,6 @@
         "pbr",
         "potato",
         "shadows",
-        "vanilla-like"
-      ],
-      "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "meeks-tweaks-radianced",
-      "projectId": "W2roaN8R",
-      "title": "Meek's Tweaks - Radianced",
-      "author": "HappyMeek",
-      "downloads": 920,
-      "iconUrl": "https://cdn.modrinth.com/data/W2roaN8R/e511de772f47edc0083b859915929a56b04b6afb.png",
-      "description": "Radianced version of Meek's Tweaks. An edit of the Trace - Radianced! shader. Adds vanilla style cloud options, new pixel water, more styles and lots of extra sliders.",
-      "pageUrl": "https://modrinth.com/shader/meeks-tweaks-radianced",
-      "gameVersions": [
-        "1.16.4",
-        "1.16.5",
-        "1.17",
-        "1.17.1",
-        "1.18",
-        "1.18.1",
-        "1.18.2",
-        "1.19",
-        "1.19.1",
-        "1.19.2",
-        "1.19.3",
-        "1.19.4",
-        "1.20",
-        "1.20.1",
-        "1.20.2",
-        "1.20.3",
-        "1.20.4",
-        "1.20.5",
-        "1.20.6",
-        "1.21",
-        "1.21.1",
-        "1.21.10",
-        "1.21.11",
-        "1.21.2",
-        "1.21.3",
-        "1.21.4",
-        "1.21.5",
-        "1.21.6",
-        "1.21.7",
-        "1.21.8",
-        "1.21.9",
-        "26.1",
-        "26.1.1",
-        "26.1.2",
-        "26.2",
-        "26.3"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/W2roaN8R/images/5698c938fc09e8ca0701f6d08d62636461aa6d4b_350.webp",
-        "https://cdn.modrinth.com/data/W2roaN8R/images/c1908ecfff37eb40647eebcb1be746b8d2dc6068_350.webp",
-        "https://cdn.modrinth.com/data/W2roaN8R/images/16960b74e50f1797a180508ab83107311ce53bf1_350.webp"
-      ],
-      "color": 15124873,
-      "categories": [
-        "atmosphere",
-        "cartoon",
-        "colored-lighting",
-        "iris",
-        "low",
-        "medium",
-        "optifine",
-        "path-tracing",
-        "semi-realistic",
         "vanilla-like"
       ],
       "hasNativeZhCN": null,
@@ -69485,6 +69460,75 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "meeks-tweaks",
+      "projectId": "H0NzCzIx",
+      "title": "Meek's Tweaks",
+      "author": "HappyMeek",
+      "downloads": 866,
+      "iconUrl": "https://cdn.modrinth.com/data/H0NzCzIx/1d4ec35eed34b39ec34113bc5b809fc5f5aa8223.png",
+      "description": "An edit of the Trace - Radianced! shader. Adds vanilla style cloud options, new pixel water, more styles and lots of extra sliders.",
+      "pageUrl": "https://modrinth.com/shader/meeks-tweaks",
+      "gameVersions": [
+        "1.16.4",
+        "1.16.5",
+        "1.17",
+        "1.17.1",
+        "1.18",
+        "1.18.1",
+        "1.18.2",
+        "1.19",
+        "1.19.1",
+        "1.19.2",
+        "1.19.3",
+        "1.19.4",
+        "1.20",
+        "1.20.1",
+        "1.20.2",
+        "1.20.3",
+        "1.20.4",
+        "1.20.5",
+        "1.20.6",
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/H0NzCzIx/images/1a077125c7d8d8bf603b8acad80e2d855e02a487_350.webp",
+        "https://cdn.modrinth.com/data/H0NzCzIx/images/5b09a6fbbe8efdb1f9e69209132238e4ffe40f67_350.webp",
+        "https://cdn.modrinth.com/data/H0NzCzIx/images/e33bf56d82d21b4ec3612da5e5131d30b1d53924_350.webp"
+      ],
+      "color": 13617333,
+      "categories": [
+        "atmosphere",
+        "bloom",
+        "cartoon",
+        "fantasy",
+        "iris",
+        "low",
+        "medium",
+        "optifine",
+        "semi-realistic",
+        "vanilla-like"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "vablevanilla",
       "projectId": "qMDs09vG",
       "title": "VableVanilla",
@@ -69688,69 +69732,34 @@
       "lastSync": "2026-12-17"
     },
     {
-      "id": "meeks-tweaks",
-      "projectId": "H0NzCzIx",
-      "title": "Meek's Tweaks",
-      "author": "HappyMeek",
-      "downloads": 840,
-      "iconUrl": "https://cdn.modrinth.com/data/H0NzCzIx/1d4ec35eed34b39ec34113bc5b809fc5f5aa8223.png",
-      "description": "An edit of the Trace - Radianced! shader. Adds vanilla style cloud options, new pixel water, more styles and lots of extra sliders.",
-      "pageUrl": "https://modrinth.com/shader/meeks-tweaks",
+      "id": "winterdream-winter-shaders",
+      "projectId": "M7kILdHK",
+      "title": "WinterBlessed – Winter Shaders",
+      "author": "Markooy",
+      "downloads": 844,
+      "iconUrl": "https://cdn.modrinth.com/data/M7kILdHK/94a6fa0abcc74191731e634efdcd67154ec99358_96.webp",
+      "description": "Shaders that add cozy winter vibes with beautiful sky",
+      "pageUrl": "https://modrinth.com/shader/winterdream-winter-shaders",
       "gameVersions": [
-        "1.16.4",
-        "1.16.5",
-        "1.17",
-        "1.17.1",
-        "1.18",
-        "1.18.1",
-        "1.18.2",
-        "1.19",
-        "1.19.1",
-        "1.19.2",
-        "1.19.3",
-        "1.19.4",
-        "1.20",
-        "1.20.1",
-        "1.20.2",
-        "1.20.3",
-        "1.20.4",
-        "1.20.5",
-        "1.20.6",
-        "1.21",
-        "1.21.1",
-        "1.21.10",
-        "1.21.11",
-        "1.21.2",
-        "1.21.3",
-        "1.21.4",
-        "1.21.5",
-        "1.21.6",
-        "1.21.7",
-        "1.21.8",
-        "1.21.9",
-        "26.1",
-        "26.1.1",
-        "26.1.2",
-        "26.2",
-        "26.3"
+        "1.21.1"
       ],
       "gallery": [
-        "https://cdn.modrinth.com/data/H0NzCzIx/images/1a077125c7d8d8bf603b8acad80e2d855e02a487_350.webp",
-        "https://cdn.modrinth.com/data/H0NzCzIx/images/5b09a6fbbe8efdb1f9e69209132238e4ffe40f67_350.webp",
-        "https://cdn.modrinth.com/data/H0NzCzIx/images/e33bf56d82d21b4ec3612da5e5131d30b1d53924_350.webp"
+        "https://cdn.modrinth.com/data/M7kILdHK/images/fccb188beb8ec4681b5e5d42b6046657516ec663_350.webp",
+        "https://cdn.modrinth.com/data/M7kILdHK/images/e6919d49d0fe6e3b8121a78f45688c4a2f40c854_350.webp",
+        "https://cdn.modrinth.com/data/M7kILdHK/images/8b545819d70bc912cf466ce2d976526b77b6096b_350.webp"
       ],
-      "color": 13617333,
+      "color": 4291779,
       "categories": [
         "atmosphere",
-        "bloom",
-        "cartoon",
-        "fantasy",
+        "colored-lighting",
+        "foliage",
+        "high",
         "iris",
         "low",
         "medium",
         "optifine",
-        "semi-realistic",
-        "vanilla-like"
+        "reflections",
+        "shadows"
       ],
       "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
@@ -70070,39 +70079,6 @@
         "bloom",
         "foliage",
         "iris",
-        "medium",
-        "optifine",
-        "reflections",
-        "shadows"
-      ],
-      "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "winterdream-winter-shaders",
-      "projectId": "M7kILdHK",
-      "title": "WinterBlessed – Winter Shaders",
-      "author": "Markooy",
-      "downloads": 823,
-      "iconUrl": "https://cdn.modrinth.com/data/M7kILdHK/ac2f5790b3417eb33c931ffebfce0b2ce3f7a508_96.webp",
-      "description": "Shaders that add cozy winter vibes with beautiful sky",
-      "pageUrl": "https://modrinth.com/shader/winterdream-winter-shaders",
-      "gameVersions": [
-        "1.21.1"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/M7kILdHK/images/fccb188beb8ec4681b5e5d42b6046657516ec663_350.webp",
-        "https://cdn.modrinth.com/data/M7kILdHK/images/e6919d49d0fe6e3b8121a78f45688c4a2f40c854_350.webp",
-        "https://cdn.modrinth.com/data/M7kILdHK/images/8b545819d70bc912cf466ce2d976526b77b6096b_350.webp"
-      ],
-      "color": 4543615,
-      "categories": [
-        "atmosphere",
-        "colored-lighting",
-        "foliage",
-        "high",
-        "iris",
-        "low",
         "medium",
         "optifine",
         "reflections",
@@ -71469,6 +71445,54 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "reflections",
+      "projectId": "t6fe7kkn",
+      "title": "Reflections",
+      "author": "AdoBobo",
+      "downloads": 730,
+      "iconUrl": "https://cdn.modrinth.com/data/t6fe7kkn/9bff5b1e893c9c1e1dbaf14d995f7d9737c2b5e6_96.webp",
+      "description": "A lightweight Vanilla+ shader featuring crisp block reflections, vibrant skies, and atmospheric dimensions",
+      "pageUrl": "https://modrinth.com/shader/reflections",
+      "gameVersions": [
+        "1.21",
+        "1.21.1",
+        "1.21.10",
+        "1.21.11",
+        "1.21.2",
+        "1.21.3",
+        "1.21.4",
+        "1.21.5",
+        "1.21.6",
+        "1.21.7",
+        "1.21.8",
+        "1.21.9",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/t6fe7kkn/images/0d859dce8c8be1bebafaa3da791bc8f20b92b623_350.webp",
+        "https://cdn.modrinth.com/data/t6fe7kkn/images/31dd56a209392a6abd4300f98a1d6c0931323bf5_350.webp",
+        "https://cdn.modrinth.com/data/t6fe7kkn/images/5cda312b1c86a8efed584d21c565f13393d9340f_350.webp"
+      ],
+      "color": 14142642,
+      "categories": [
+        "atmosphere",
+        "colored-lighting",
+        "iris",
+        "low",
+        "optifine",
+        "reflections",
+        "shadows",
+        "vanilla-like"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "dizzyshaders",
       "projectId": "kSQhIuld",
       "title": "Dizzy Shaders",
@@ -72574,54 +72598,6 @@
         "reflections",
         "semi-realistic",
         "shadows"
-      ],
-      "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "reflections",
-      "projectId": "t6fe7kkn",
-      "title": "Reflections",
-      "author": "AdoBobo",
-      "downloads": 683,
-      "iconUrl": "https://cdn.modrinth.com/data/t6fe7kkn/9bff5b1e893c9c1e1dbaf14d995f7d9737c2b5e6_96.webp",
-      "description": "A lightweight Vanilla+ shader featuring crisp block reflections, vibrant skies, and atmospheric dimensions",
-      "pageUrl": "https://modrinth.com/shader/reflections",
-      "gameVersions": [
-        "1.21",
-        "1.21.1",
-        "1.21.10",
-        "1.21.11",
-        "1.21.2",
-        "1.21.3",
-        "1.21.4",
-        "1.21.5",
-        "1.21.6",
-        "1.21.7",
-        "1.21.8",
-        "1.21.9",
-        "26.1",
-        "26.1.1",
-        "26.1.2",
-        "26.2",
-        "26.3",
-        "26.4"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/t6fe7kkn/images/31dd56a209392a6abd4300f98a1d6c0931323bf5_350.webp",
-        "https://cdn.modrinth.com/data/t6fe7kkn/images/5cda312b1c86a8efed584d21c565f13393d9340f_350.webp",
-        "https://cdn.modrinth.com/data/t6fe7kkn/images/4fe943922862be41f88e5a33278f6df1b73d05e7_350.webp"
-      ],
-      "color": 14142642,
-      "categories": [
-        "atmosphere",
-        "colored-lighting",
-        "iris",
-        "low",
-        "optifine",
-        "reflections",
-        "shadows",
-        "vanilla-like"
       ],
       "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
@@ -82869,6 +82845,40 @@
       "lastSync": "2026-12-17"
     },
     {
+      "id": "herosshaders",
+      "projectId": "JuRmCa1G",
+      "title": "HerosShaders",
+      "author": "dryhil",
+      "downloads": 163,
+      "iconUrl": "",
+      "description": "Breathe new life into Minecraft with realistic water, dynamic fog, and advanced cinematic effects.",
+      "pageUrl": "https://modrinth.com/shader/herosshaders",
+      "gameVersions": [
+        "1.21.11",
+        "26.1",
+        "26.1.1",
+        "26.1.2",
+        "26.2",
+        "26.3",
+        "26.4"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/JuRmCa1G/images/6c0830430f76579454fb815583934860b5081983_350.webp",
+        "https://cdn.modrinth.com/data/JuRmCa1G/images/1b973097f6628151336c2c3cc1865f3ef072f74e_350.webp",
+        "https://cdn.modrinth.com/data/JuRmCa1G/images/4a4a33421e5ee3d5a952920ba48bc21dbb821401_350.webp"
+      ],
+      "color": "",
+      "categories": [
+        "atmosphere",
+        "iris",
+        "medium",
+        "potato",
+        "vanilla-like"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
       "id": "celestiasky",
       "projectId": "492RpZxW",
       "title": "Celestia",
@@ -82927,39 +82937,6 @@
         "realistic",
         "semi-realistic",
         "shadows"
-      ],
-      "hasNativeZhCN": null,
-      "lastSync": "2026-12-17"
-    },
-    {
-      "id": "herosshaders",
-      "projectId": "JuRmCa1G",
-      "title": "HerosShaders",
-      "author": "dryhil",
-      "downloads": 161,
-      "iconUrl": "",
-      "description": "Breathe new life into Minecraft with realistic water, dynamic fog, and advanced cinematic effects.",
-      "pageUrl": "https://modrinth.com/shader/herosshaders",
-      "gameVersions": [
-        "1.21.11",
-        "26.1",
-        "26.1.1",
-        "26.1.2",
-        "26.2",
-        "26.3"
-      ],
-      "gallery": [
-        "https://cdn.modrinth.com/data/JuRmCa1G/images/6c0830430f76579454fb815583934860b5081983_350.webp",
-        "https://cdn.modrinth.com/data/JuRmCa1G/images/1b973097f6628151336c2c3cc1865f3ef072f74e_350.webp",
-        "https://cdn.modrinth.com/data/JuRmCa1G/images/4a4a33421e5ee3d5a952920ba48bc21dbb821401_350.webp"
-      ],
-      "color": "",
-      "categories": [
-        "atmosphere",
-        "iris",
-        "medium",
-        "potato",
-        "vanilla-like"
       ],
       "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
@@ -83704,6 +83681,39 @@
         "low",
         "optifine",
         "vanilla-like"
+      ],
+      "hasNativeZhCN": null,
+      "lastSync": "2026-12-17"
+    },
+    {
+      "id": "nothing-rk_devil006",
+      "projectId": "1j3V3kVa",
+      "title": "Nothing",
+      "author": "RK_Devil006",
+      "downloads": 6,
+      "iconUrl": "https://cdn.modrinth.com/data/1j3V3kVa/3b3397a4298d2d54fbb811953faf4264aaa926bd_96.webp",
+      "description": "shader pack name completely blank/nothing.",
+      "pageUrl": "https://modrinth.com/shader/nothing-rk_devil006",
+      "gameVersions": [
+        "1.21.11"
+      ],
+      "gallery": [
+        "https://cdn.modrinth.com/data/1j3V3kVa/images/22b03d7b1e9351692aebfd173d1ad01c516ee08b_350.webp",
+        "https://cdn.modrinth.com/data/1j3V3kVa/images/13f3d7c1f1720e391c433f8a027299a1785adf90_350.webp",
+        "https://cdn.modrinth.com/data/1j3V3kVa/images/8e00b8a3d41fcea6395058d4b359447885d6017e_350.webp"
+      ],
+      "color": 16777215,
+      "categories": [
+        "cartoon",
+        "colored-lighting",
+        "cursed",
+        "fantasy",
+        "high",
+        "iris",
+        "low",
+        "medium",
+        "optifine",
+        "potato"
       ],
       "hasNativeZhCN": null,
       "lastSync": "2026-12-17"
